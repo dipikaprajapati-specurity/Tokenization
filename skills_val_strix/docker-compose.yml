@@ -1,0 +1,14 @@
+# Runs the benchmark target in a container, publishing port 7000 to the host.
+# Because the port is published to the host, Strix's sandbox reaches it at
+# http://host.docker.internal:7000 (Strix maps host.docker.internal -> host-gateway).
+#
+#   docker compose up --build        # start (Ctrl-C to stop)
+#   docker compose up --build -d     # start in background
+#   docker compose down              # stop & remove
+services:
+  acme-bench:
+    build: .
+    container_name: acme-bench
+    ports:
+      - "7001:7001"          # host:container  -> reachable at localhost:7000 and host.docker.internal:7000
+    restart: unless-stopped
