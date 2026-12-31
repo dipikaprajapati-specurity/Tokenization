@@ -1,1 +1,10 @@
 saleor/saleor/VULN-TESTING.md
+
+# venvs, binaries, caches, OS cruft
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+flask_1.0/Flaskk/ngrok
+*.sqlite
