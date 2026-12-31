@@ -8,3 +8,6 @@ __pycache__/
 .DS_Store
 flask_1.0/Flaskk/ngrok
 *.sqlite
+
+# saleor copy removed from this branch (kept locally)
+saleor/
